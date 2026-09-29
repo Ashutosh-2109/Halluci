@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+pydantic
+sentence-transformers
+transformers
+peft
+torch
+qdrant-client
+supabase
+requests
+nltk
+sentencepiece
