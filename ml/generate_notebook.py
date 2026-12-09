@@ -249,6 +249,8 @@ notebook = {
  "nbformat_minor": 4
 }
 
-with open(r'c:\Users\Ashutosh Pandey\Documents\Engineering\CODING\Projects\Halluci\ml\train_nli_lora.ipynb', 'w', encoding='utf-8') as f:
+output_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'train_nli_lora.ipynb')
+
+with open(output_path, 'w', encoding='utf-8') as f:
     json.dump(notebook, f, indent=1)
 print("Notebook created successfully.")
