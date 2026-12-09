@@ -1,12 +1,11 @@
-fastapi
-uvicorn
-pydantic
-sentence-transformers
-transformers
-peft
-torch
-qdrant-client
-supabase
-requests
-nltk
-sentencepiece
+# Runtime dependencies for the FastAPI backend.
+# sentencepiece is not imported directly, but the DeBERTa tokenizer needs it.
+fastapi>=0.110,<1
+uvicorn>=0.27,<1
+pydantic>=2.6,<3
+sentence-transformers>=3.0,<7
+transformers>=4.40,<6
+torch>=2.2,<3
+qdrant-client>=1.10,<2
+nltk>=3.8,<4
+sentencepiece>=0.1.99,<1
